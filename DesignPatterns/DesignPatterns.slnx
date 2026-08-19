@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BehavioralPatterns/BehavioralPatterns.csproj" />
+  <Project Path="CreationalPatterns/CreationalPatterns.csproj" />
+  <Project Path="DesignPatterns/DesignPatterns.csproj" />
+  <Project Path="StructuralPatterns/StructuralPatterns.csproj" />
+</Solution>
