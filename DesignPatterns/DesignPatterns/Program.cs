@@ -1,10 +1,16 @@
-﻿namespace DesignPatterns
+﻿using BehavioralPatterns;
+using BehavioralPatterns.Strategy;
+using DesignPatterns.PatternsManager;
+
+namespace DesignPatterns
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+           BehavioralPatternManager behavioralPatternManager = new BehavioralPatternManager();
+           behavioralPatternManager.ExecuteBehavioralPattern();
+
         }
     }
 }
